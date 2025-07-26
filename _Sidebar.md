@@ -19,7 +19,6 @@
 
 * [Pull Request Review](https://github.com/duyalva/t15/wiki/Pull-Request-Review)
 * [Code Inspection](https://github.com/duyalva/t15/wiki/Code-Inspection)
-* [User Experience](https://github.com/duyalva/t15/wiki/User-Experience)
 
 **Team**
 
